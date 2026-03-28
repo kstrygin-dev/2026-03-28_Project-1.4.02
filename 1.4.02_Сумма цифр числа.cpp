@@ -11,7 +11,7 @@ int main()
 	std::cout << "¬ведите целое число:  " << std::endl;
 	std::cin >> chislo;
 
-	while (chislo != 0) {				
+	while (chislo > 0) {				
 		sum += chislo % 10;
 				chislo /= 10;						
 	}
